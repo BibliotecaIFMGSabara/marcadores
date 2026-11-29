@@ -1,5 +1,5 @@
-// Atualização da textura porosa do brilho localizado.
-const CACHE_NAME = "entrelinhas-v17";
+// Atualização da janela de zoom com giro frente e verso.
+const CACHE_NAME = "entrelinhas-v18";
 const SHELL = ["./", "./index.html", "./style.css", "./app.js", "./catalogo.js", "./favicon.svg", "./manifest.webmanifest", "./icons/icon-192.svg", "./icons/icon-512.svg", "./efeitos/nuvenzinha-brilhante-mascara.svg", "./efeitos/nuvenzinha-brilhante-mascara-diagonal.png"];
 
 self.addEventListener("install", event => {
