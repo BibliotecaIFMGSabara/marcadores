@@ -33,7 +33,6 @@ window.MARCADORES = [
   { titulo: "Estrela", imagem: "imagens/estrela.jpg" },
   { titulo: "Estrelas e Cerejas", imagem: "imagens/estrelas-e-cerejas.jpg" },
   { titulo: "Estrelas", imagem: "imagens/estrelas.jpg" },
-  { titulo: "Fim da escala 6x1", imagem: "imagens/fim-da-escala-6x1.jpg", autoria: "Pontos de Luta", autorUrl: "https://www.instagram.com/pontosdeluta/" },
   { titulo: "Flores", imagem: "imagens/flores.jpg" },
   { titulo: "Flores4", imagem: "imagens/flores4.jpg" },
   { titulo: "Frieren", imagem: "imagens/frieren.jpg", autoria: "Tomich" },
