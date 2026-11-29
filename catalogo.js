@@ -20,7 +20,6 @@ window.MARCADORES = [
   { titulo: "Chuva No Jardim", imagem: "imagens/chuva-no-jardim.jpg" },
   { titulo: "Chuvinha", imagem: "imagens/chuvinha.jpg" },
   { titulo: "Colagem", imagem: "imagens/colagem.jpg", autoria: "Luisa Cordeiro" },
-  { titulo: "Colorido", imagem: "imagens/colorido.jpg" },
   { titulo: "Coloridos 2", imagem: "imagens/coloridos-2.jpg" },
   { titulo: "Coloridos 3", imagem: "imagens/coloridos-3.jpg" },
   { titulo: "Coração Estrela", imagem: "imagens/coracao-estrela.jpg" },
