@@ -53,7 +53,6 @@ window.MARCADORES = [
   { titulo: "Joaninha", imagem: "imagens/joaninha.jpg" },
   { titulo: "Laguna", imagem: "imagens/laguna.jpg", verso: "imagens/laguna-verso.jpg", autoria: "Ana Clara", autorUrl: "https://www.instagram.com/docinhosanimados/" },
   { titulo: "Lua", imagem: "imagens/lua.jpg" },
-  { titulo: "Luisa", imagem: "imagens/luisa.jpg" },
   { titulo: "Maria", imagem: "imagens/maria.jpg"},
   { titulo: "Matemática", imagem: "imagens/matematica.jpg", autoria: "Lavinia" },
   { titulo: "Melancia", imagem: "imagens/melancia.jpg" },
