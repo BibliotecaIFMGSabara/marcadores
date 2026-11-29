@@ -16,7 +16,6 @@ window.MARCADORES = [
   { titulo: "Bolinhas (2)", imagem: "imagens/bolinhas (2).jpg" },
   { titulo: "Bolinhas", imagem: "imagens/bolinhas.jpg" },
   { titulo: "Bolo No Pote", imagem: "imagens/bolo-no-pote.jpg" },
-  { titulo: "Borboletas", imagem: "imagens/borboletas.jpg" },
   { titulo: "Cabelo Ao Vento", imagem: "imagens/cabelo-ao-vento.jpg", autoria: "Luisa Cordeiro", verso: "imagens/cabelo-ao-vento-verso.jpg"},
   { titulo: "Cê Tá Bem?", imagem: "imagens/ce-ta-bem.jpg", autoria: "Thaís C. Ávila" },
   { titulo: "Chuva No Jardim", imagem: "imagens/chuva-no-jardim.jpg" },
