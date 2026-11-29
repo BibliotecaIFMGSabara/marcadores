@@ -128,5 +128,9 @@ window.MARCADORES = [
   { titulo: "Qual e a Musica 3 2ª Voz", imagem: "imagens/qual-e-a-musica-3-2ª-voz-autoria-alex-alves.png", verso: "imagens/qual-e-a-musica-3-2ª-voz-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
   { titulo: "Qual e a Musica 5", imagem: "imagens/qual-e-a-musica-5-autoria-alex-alves.png", verso: "imagens/qual-e-a-musica-5-verso-autoria-alex-alves.png", autoria: "Alex Alves" },
   { titulo: "Sayaka Miki Oktavia Von Seckendorff", imagem: "imagens/sayaka-miki-oktavia-von-seckendorff-autoria-max.png", verso: "imagens/sayaka-miki-oktavia-von-seckendorff-autoria-max-verso.png", autoria: "Max" },
-  { titulo: "Luisa", imagem: "imagens/luisa-autoria-bárbara-fantoni.png", autoria: "Bárbara Fantoni" }
+  { titulo: "Luisa", imagem: "imagens/luisa-autoria-bárbara-fantoni.png", autoria: "Bárbara Fantoni" },
+  { titulo: "Borboletas", imagem: "imagens/borboletas.png" },
+  { titulo: "Cabelo ao Vento", imagem: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro.png", verso: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro-verso.png", autoria: "Luisa Cordeiro" },
+  { titulo: "Colorido", imagem: "imagens/colorido.png" },
+  { titulo: "Fim da Escala 6x1", imagem: "imagens/fim-da-escala-6x1.png" }
 ];
