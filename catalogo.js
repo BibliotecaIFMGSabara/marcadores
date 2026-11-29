@@ -120,5 +120,18 @@ window.MARCADORES = [
   { titulo: "Yin Yang Complemento", imagem: "imagens/yin-yang-complemento-autoria-thalita-karolaine.png", autoria: "Thalita Karolaine" },
   { titulo: "Yokai Watch Punk Tactics", imagem: "imagens/yokai-watch-punk-tactics-autoria-max.png", verso: "imagens/yokai-watch-punk-tactics-verso-autoria-max.png", autoria: "Max" },
   { titulo: "Nuvenzinha Brilhante", imagem: "imagens/nuvenzinha-brilhante-autoria-rihanna-kathleen.png", autoria: "Rihanna Kathleen", verso: "imagens/nuvenzinha-brilhante-verso-autoria-rihanna-kathleen.png", brilho: "./efeitos/nuvenzinha-brilhante-mascara-diagonal.png" },
-  { titulo: "Retinta Beleza", imagem: "imagens/retinta-beleza-autoria-cíntia-amorim.png", autoria: "Cíntia Amorim", autorUrl:  "https://cintiaamorim.com/" }
+  { titulo: "Retinta Beleza", imagem: "imagens/retinta-beleza-autoria-cíntia-amorim.png", autoria: "Cíntia Amorim", autorUrl:  "https://cintiaamorim.com/" },
+  { titulo: "Abstrato 5", imagem: "imagens/abstrato-5.png" },
+  { titulo: "E o Oscar Vai Para... 1", imagem: "imagens/e-o-oscar-vai-para...-1-autoria-alex-alves.png", verso: "imagens/e-o-oscar-vai-para...-1-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
+  { titulo: "E o Oscar Vai Para... 2", imagem: "imagens/e-o-oscar-vai-para...-2-autoria-alex-alves.png", verso: "imagens/e-o-oscar-vai-para...-2-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
+  { titulo: "E o Oscar Vai Para... 3", imagem: "imagens/e-o-oscar-vai-para...-3-autoria-alex-alves.png", verso: "imagens/e-o-oscar-vai-para...-3-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
+  { titulo: "E o Oscar Vai Para... 4", imagem: "imagens/e-o-oscar-vai-para...-4-autoria-alex-alves.png", verso: "imagens/e-o-oscar-vai-para...-4-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
+  { titulo: "Fear Eats The Sow", imagem: "imagens/fear-eats-the-sow.png" },
+  { titulo: "Fusca Azul", imagem: "imagens/fusca-azul.png" },
+  { titulo: "Gatinho", imagem: "imagens/gatinho-autoria-rihanna-kathleen.png", verso: "imagens/gatinho-autoria-rihanna-kathleen-verso.png", autoria: "Rihanna Kathleen" },
+  { titulo: "Luisa", imagem: "imagens/luisa.png" },
+  { titulo: "Natal", imagem: "imagens/natal.png" },
+  { titulo: "Qual e a Musica 3 2ª Voz", imagem: "imagens/qual-e-a-musica-3-2ª-voz-autoria-alex-alves.png", verso: "imagens/qual-e-a-musica-3-2ª-voz-autoria-alex-alves-verso.png", autoria: "Alex Alves" },
+  { titulo: "Qual e a Musica 5", imagem: "imagens/qual-e-a-musica-5-autoria-alex-alves.png", verso: "imagens/qual-e-a-musica-5-verso-autoria-alex-alves.png", autoria: "Alex Alves" },
+  { titulo: "Sayaka Miki Oktavia Von Seckendorff", imagem: "imagens/sayaka-miki-oktavia-von-seckendorff-autoria-max.png", verso: "imagens/sayaka-miki-oktavia-von-seckendorff-autoria-max-verso.png", autoria: "Max" }
 ];
