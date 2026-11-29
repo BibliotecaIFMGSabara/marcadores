@@ -74,7 +74,6 @@ window.MARCADORES = [
   { titulo: "Tiago Motoca", imagem: "imagens/tiago-motoca.jpg", autoria: "Lavinia" },
   { titulo: "Tiago1", imagem: "imagens/tiago1.jpg", autoria: "Lavinia" },
   { titulo: "Tiago2", imagem: "imagens/tiago2.jpg" },
-  { titulo: "Tiago3", imagem: "imagens/tiago3.jpg" },
   { titulo: "Tigrinho", imagem: "imagens/tigrinho.jpg" },
   { titulo: "Touca", imagem: "imagens/touca.jpg" },
   { titulo: "Triângulos", imagem: "imagens/triangulos.jpg" },
