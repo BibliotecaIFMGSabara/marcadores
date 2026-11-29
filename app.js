@@ -10,8 +10,13 @@
   const loadMoreButton = document.getElementById("gallery-more");
   const dialog = document.getElementById("image-dialog");
   const dialogImage = document.getElementById("dialog-image");
+  const dialogImageBack = document.getElementById("dialog-image-back");
   const dialogImageGloss = document.getElementById("dialog-image-gloss");
   const dialogTitle = document.getElementById("dialog-title");
+  const dialogFlipInner = document.getElementById("dialog-flip-inner");
+  const dialogFlipToggle = document.getElementById("dialog-flip-toggle");
+  let dialogMarkerTitle = "";
+  let dialogGlossMask = "";
   const featuredStage = document.getElementById("featured-marker-stage");
   const featuredTitle = document.getElementById("featured-marker-title");
   const featuredAuthor = document.getElementById("featured-marker-author");
@@ -162,23 +167,62 @@
       : total + " MARCADORES NA COLEÇÃO";
   }
 
-  function openImage(src, title, side, glossMask) {
-    dialogImage.src = src;
-    dialogImage.alt = title + (side ? " — " + side : "");
-    dialogTitle.textContent = title + (side ? " · " + side : "");
+  function setDialogSide(showBack) {
+    if (!dialogFlipInner) return;
+
+    const showingBack = Boolean(showBack);
+    dialogFlipInner.classList.toggle("is-flipped", showingBack);
+
+    if (dialogImage) dialogImage.setAttribute("aria-hidden", String(showingBack));
+    if (dialogImageBack) dialogImageBack.setAttribute("aria-hidden", String(!showingBack));
+
     if (dialogImageGloss) {
-      const showGloss = Boolean(glossMask && side !== "verso");
+      const showGloss = Boolean(dialogGlossMask && !showingBack);
       dialogImageGloss.hidden = !showGloss;
       if (showGloss) {
-        dialogImageGloss.style.setProperty("--gloss-mask", "url(" + JSON.stringify(glossMask) + ")");
+        dialogImageGloss.style.setProperty("--gloss-mask", "url(" + JSON.stringify(dialogGlossMask) + ")");
       } else {
         dialogImageGloss.style.removeProperty("--gloss-mask");
       }
     }
+
+    if (dialogMarkerTitle) {
+      dialogTitle.textContent = dialogMarkerTitle + " · " + (showingBack ? "verso" : "frente");
+    }
+
+    if (dialogFlipToggle) {
+      dialogFlipToggle.textContent = "↔ " + (showingBack ? "Ver frente" : "Ver verso");
+      dialogFlipToggle.setAttribute("aria-label", showingBack ? "Ver frente do marcador" : "Ver verso do marcador");
+    }
+  }
+
+  function openImage(src, title, side, glossMask, flipPair) {
+    const frontSrc = flipPair?.front || (side === "verso" ? "" : src);
+    const backSrc = flipPair?.back || (side === "verso" ? src : "");
+
+    dialogMarkerTitle = title;
+    dialogGlossMask = glossMask || "";
+
+    dialogImage.src = frontSrc || src;
+    dialogImage.alt = title + " — frente";
+
+    if (dialogImageBack) {
+      dialogImageBack.src = backSrc;
+      dialogImageBack.alt = backSrc ? title + " — verso" : "";
+    }
+
+    if (dialogFlipToggle) {
+      const hasFlip = Boolean(frontSrc && backSrc);
+      dialogFlipToggle.hidden = !hasFlip;
+      dialogFlipToggle.disabled = !hasFlip;
+    }
+
+    setDialogSide(side === "verso");
+
     if (typeof dialog.showModal === "function") dialog.showModal();
   }
 
-  function addImage(parent, src, title, side, glossMask) {
+  function addImage(parent, src, title, side, glossMask, flipPair) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "product-side";
@@ -203,7 +247,7 @@
     label.textContent = side || "frente";
     button.appendChild(label);
 
-    button.addEventListener("click", () => openImage(src, title, side, glossMask));
+    button.addEventListener("click", () => openImage(src, title, side, glossMask, flipPair));
     parent.appendChild(button);
     return button;
   }
@@ -441,9 +485,10 @@
     const imageWrap = document.createElement("div");
     imageWrap.className = marker.verso ? "product-image-wrap has-verso" : "product-image-wrap";
     addSelectionControl(imageWrap, marker);
-    const frontButton = addImage(imageWrap, marker.imagem, marker.titulo, "frente", marker.brilho);
+    const flipPair = marker.verso ? { front: marker.imagem, back: marker.verso } : null;
+    const frontButton = addImage(imageWrap, marker.imagem, marker.titulo, "frente", marker.brilho, flipPair);
     if (marker.verso) {
-      const backButton = addImage(imageWrap, marker.verso, marker.titulo, "verso");
+      const backButton = addImage(imageWrap, marker.verso, marker.titulo, "verso", "", flipPair);
       setupMobileFlip(imageWrap, frontButton, backButton);
     }
 
@@ -500,8 +545,9 @@
     wrapper.className = "product-image-wrap has-verso featured-marker-image";
     wrapper.setAttribute("aria-label", "Marcador " + marker.titulo + " em destaque");
 
-    const frontButton = addImage(wrapper, marker.imagem, marker.titulo, "frente", marker.brilho);
-    const backButton = addImage(wrapper, marker.verso, marker.titulo, "verso");
+    const flipPair = { front: marker.imagem, back: marker.verso };
+    const frontButton = addImage(wrapper, marker.imagem, marker.titulo, "frente", marker.brilho, flipPair);
+    const backButton = addImage(wrapper, marker.verso, marker.titulo, "verso", "", flipPair);
     frontButton.querySelector("img").loading = "eager";
     backButton.querySelector("img").loading = "eager";
 
@@ -871,6 +917,14 @@
   }));
 
   document.getElementById("dialog-close").addEventListener("click", () => dialog.close());
+
+  if (dialogFlipToggle) {
+    dialogFlipToggle.addEventListener("click", () => {
+      if (dialogFlipToggle.disabled || !dialogFlipInner) return;
+      setDialogSide(!dialogFlipInner.classList.contains("is-flipped"));
+    });
+  }
+
   dialog.addEventListener("click", event => {
     if (event.target === dialog) dialog.close();
   });
