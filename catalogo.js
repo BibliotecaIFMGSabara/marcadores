@@ -22,7 +22,6 @@ window.MARCADORES = [
   { titulo: "Colagem", imagem: "imagens/colagem.jpg", autoria: "Luisa Cordeiro" },
   { titulo: "Coloridos 2", imagem: "imagens/coloridos-2.jpg" },
   { titulo: "Coloridos 3", imagem: "imagens/coloridos-3.jpg" },
-  { titulo: "Coração Estrela", imagem: "imagens/coracao-estrela.jpg" },
   { titulo: "Corações", imagem: "imagens/coracoes.jpg" },
   { titulo: "Corações1", imagem: "imagens/coracoes1.jpg" },
   { titulo: "Cores", imagem: "imagens/cores.jpg" },
@@ -128,5 +127,6 @@ window.MARCADORES = [
   { titulo: "Borboletas", imagem: "imagens/borboletas.png" },
   { titulo: "Cabelo ao Vento", imagem: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro.png", verso: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro-verso.png", autoria: "Luisa Cordeiro" },
   { titulo: "Colorido", imagem: "imagens/colorido.png" },
-  { titulo: "Fim da Escala 6x1", imagem: "imagens/fim-da-escala-6x1.png", autoria: "Pontos de Luta", autorUrl:  "https://www.instagram.com/pontosdeluta/" }
+  { titulo: "Fim da Escala 6x1", imagem: "imagens/fim-da-escala-6x1.png", autoria: "Pontos de Luta", autorUrl:  "https://www.instagram.com/pontosdeluta/" },
+  { titulo: "Coração Estrela", imagem: "imagens/coracao-estrela-autoria-luana.jpg", autoria: "Luana" }
 ];
