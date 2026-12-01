@@ -128,5 +128,5 @@ window.MARCADORES = [
   { titulo: "Cabelo ao Vento", imagem: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro.png", verso: "imagens/cabelo-ao-vento-autoria-luisa-cordeiro-verso.png", autoria: "Luisa Cordeiro" },
   { titulo: "Colorido", imagem: "imagens/colorido.png" },
   { titulo: "Fim da Escala 6x1", imagem: "imagens/fim-da-escala-6x1.png", autoria: "Pontos de Luta", autorUrl:  "https://www.instagram.com/pontosdeluta/" },
-  { titulo: "Coração Estrela", imagem: "imagens/coracao-estrela-autoria-luana.jpg", autoria: "Luana" }
+  { titulo: "Coração Estrela", imagem: "imagens/coracao-estrela-autoria-luana-c.-f..jpg", autoria: "Luana C. F." }
 ];
